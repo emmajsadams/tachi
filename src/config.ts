@@ -22,7 +22,7 @@ const PROVIDER_DEFAULTS: Record<string, { baseUrl: string; envKey: string }> = {
 };
 
 export function loadConfig(providerOverride?: string): Config {
-  const provider = providerOverride ?? process.env["NAVI_PROVIDER"] ?? "anthropic";
+  const provider = providerOverride ?? process.env["TACHI_PROVIDER"] ?? "anthropic";
   const defaults = PROVIDER_DEFAULTS[provider] ?? PROVIDER_DEFAULTS["anthropic"]!;
 
   const apiKey = process.env[defaults.envKey] ?? process.env["ANTHROPIC_API_KEY"];
@@ -34,9 +34,9 @@ export function loadConfig(providerOverride?: string): Config {
 
   const raw = {
     apiKey,
-    model: process.env["NAVI_MODEL"] ?? defaultModel,
+    model: process.env["TACHI_MODEL"] ?? defaultModel,
     baseUrl: process.env[`${provider.toUpperCase()}_BASE_URL`] ?? defaults.baseUrl,
-    maxTokens: Number(process.env["NAVI_MAX_TOKENS"] ?? "4096"),
+    maxTokens: Number(process.env["TACHI_MAX_TOKENS"] ?? "4096"),
     provider,
   };
 

@@ -1,4 +1,4 @@
-# CLAUDE.md — Agent Rules for navi
+# CLAUDE.md — Agent Rules for tachi
 
 ## Development Cycle
 
@@ -39,7 +39,7 @@ Pre-commit hook (husky) runs oxfmt + oxlint + tests + tsc automatically.
 - **Lint:** oxlint
 - **Format:** oxfmt
 - **Test:** bun test
-- **Path:** `~/code/navi/`
+- **Path:** `~/code/tachi/`
 
 ## Architecture
 
@@ -54,7 +54,7 @@ _Architecture section will grow as the project does._
 
 | Command | What it does |
 |---------|-------------|
-| `bun start` | Run navi |
+| `bun start` | Run tachi |
 | `bun dev` | Run with file watching |
 | `bun test` | Run tests |
 | `bun run lint` | oxlint |

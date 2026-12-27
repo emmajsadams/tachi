@@ -174,7 +174,7 @@ async function runRepl(
   const toolNames = toolRegistry ? toolRegistry.tools.map((t) => t.name).join(", ") : "none";
 
   // Header
-  console.log(styled("navi", color.bold, color.cyan) + styled(" v0.7.0", color.dim));
+  console.log(styled("tachi", color.bold, color.cyan) + styled(" v0.7.0", color.dim));
   console.log(styled(`provider: ${provider.name} · model: ${config.model}`, color.dim));
   console.log(styled(`tools: ${toolNames}`, color.dim));
   console.log(
