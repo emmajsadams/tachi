@@ -43,7 +43,7 @@ const sessionDataSchema = z.object({
 
 export type SessionData = z.infer<typeof sessionDataSchema>;
 
-const SESSIONS_DIR = join(homedir(), ".navi", "sessions");
+const SESSIONS_DIR = join(homedir(), ".tachi", "sessions");
 
 function ensureDir(): void {
   if (!existsSync(SESSIONS_DIR)) {

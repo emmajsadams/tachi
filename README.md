@@ -1,6 +1,6 @@
-# navi
+# tachi
 
-TypeScript TUI agent harness. Named after the computers in [Serial Experiments Lain](https://en.wikipedia.org/wiki/Serial_Experiments_Lain).
+TypeScript TUI agent harness. Named after the Tachikoma, the AI tanks in [Ghost in the Shell: Stand Alone Complex](https://en.wikipedia.org/wiki/Ghost_in_the_Shell:_Stand_Alone_Complex).
 
 A learning project — building an AI agent loop from scratch to understand the internals: message management, tool execution, context windows, and terminal UI.
 
@@ -43,7 +43,7 @@ bun dev
 
 | Command | Description |
 |---------|-------------|
-| `bun start` | Run navi |
+| `bun start` | Run tachi |
 | `bun dev` | Run with file watching |
 | `bun test` | Run tests |
 | `bun run lint` | Lint with oxlint |
@@ -168,7 +168,7 @@ Each milestone builds on the last. Designed for learning — every phase teaches
 Essential reading for understanding agent harness design:
 
 - **[The Harness Problem](https://blog.can.ac/2026/02/12/the-harness-problem/)** — Can Bölük's deep dive on how edit tool design matters more than model choice. Improved 15 LLMs by only changing the harness. Introduces hashline edits.
-- **[Anthropic Messages API](https://docs.anthropic.com/en/api/messages)** — The raw API navi is built against. Streaming, tool use, message format.
+- **[Anthropic Messages API](https://docs.anthropic.com/en/api/messages)** — The raw API tachi is built against. Streaming, tool use, message format.
 - **[Anthropic Tool Use Guide](https://docs.anthropic.com/en/docs/build-with-claude/tool-use/overview)** — How tool_use and tool_result blocks work in the message protocol.
 - **[Pi Coding Agent](https://github.com/badlogic/pi-mono)** — Open-source coding agent by Mario Zechner. Clean reference implementation.
 - **[oh-my-pi](https://github.com/can1357/oh-my-pi)** — Can Bölük's fork of Pi with 1,300+ commits of harness experimentation.

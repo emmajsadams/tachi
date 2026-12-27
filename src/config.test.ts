@@ -6,10 +6,10 @@ describe("loadConfig", () => {
 
   beforeEach(() => {
     process.env["ANTHROPIC_API_KEY"] = "test-key-123";
-    delete process.env["NAVI_MODEL"];
+    delete process.env["TACHI_MODEL"];
     delete process.env["ANTHROPIC_BASE_URL"];
-    delete process.env["NAVI_MAX_TOKENS"];
-    delete process.env["NAVI_PROVIDER"];
+    delete process.env["TACHI_MAX_TOKENS"];
+    delete process.env["TACHI_PROVIDER"];
     delete process.env["OPENAI_API_KEY"];
   });
 
@@ -27,9 +27,9 @@ describe("loadConfig", () => {
   });
 
   it("respects env overrides", () => {
-    process.env["NAVI_MODEL"] = "claude-haiku-35-20241022";
+    process.env["TACHI_MODEL"] = "claude-haiku-35-20241022";
     process.env["ANTHROPIC_BASE_URL"] = "https://custom.api.com";
-    process.env["NAVI_MAX_TOKENS"] = "1024";
+    process.env["TACHI_MAX_TOKENS"] = "1024";
 
     const config = loadConfig();
     expect(config.model).toBe("claude-haiku-35-20241022");

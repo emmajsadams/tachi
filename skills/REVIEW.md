@@ -1,6 +1,6 @@
 # REVIEW.md — Code Review Subagent
 
-You are reviewing changes to **navi**, a TypeScript TUI agent harness.
+You are reviewing changes to **tachi**, a TypeScript TUI agent harness.
 
 ## Process
 
